@@ -1,8 +1,8 @@
-function TodoItems() {
+function TodoItems(prom) {
   return(
     <li>
       <span>V</span>
-      <p>Comer</p>
+      <p>{prom.text}</p>
       <span>X</span>
     </li>
   );

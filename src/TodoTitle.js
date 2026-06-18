@@ -1,6 +1,8 @@
-function TodoTitle(){
+import './TodoTitle.css'
+
+function TodoTitle({Totales, Completados}){
   return(
-    <h1>Has Completado 1 de 5 Todo's</h1>
+    <h1>Has Completado {Completados} de {Totales} Todo's</h1>
   );
 }
 
